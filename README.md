@@ -22,12 +22,24 @@ I'm **Eli**, a developer from Brazil and founder of [triooo](https://www.triooo.
 ## Latest releases
 
 <!-- releases:start -->
-[LocDev](https://github.com/trbros/locdev/releases/latest) · [Lyrius](https://github.com/bnacci/lyrius-releases/releases/latest) · [makevid](https://www.npmjs.com/package/@triooo/makevid) · [Named Routes](https://www.npmjs.com/package/@triooo/named-routes)
+| Date | Project | Version |
+|:--|:--|:--|
+| 2026-12-30 | [makevid](https://www.npmjs.com/package/@triooo/makevid/v/0.2.0) | 0.2.0 |
+| 2026-12-29 | [LocDev](https://github.com/trbros/locdev/releases/tag/v0.23.0) | v0.23.0 |
+| 2026-11-27 | [Named Routes](https://www.npmjs.com/package/@triooo/named-routes/v/2.2.0) | 2.2.0 |
+| 2026-11-23 | [Lyrius](https://github.com/bnacci/lyrius-releases/releases/tag/v1.0.2) | v1.0.2 |
+| 2026-09-19 | [XP Level System](https://www.npmjs.com/package/xp-level-system/v/1.1.0) | 1.1.0 |
+| 2025-09-29 | [Gamio](https://packagist.org/packages/bnacci/gamio) | v1.0.0 |
 <!-- releases:end -->
 
 ## GitHub activity
 
 <!-- stats:start -->
-[Public repositories](https://github.com/bnacci?tab=repositories) · [Contribution history](https://github.com/bnacci)
+**5** public repositories on @bnacci · **1** stars and **0** forks across the six featured repositories
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
+  <img src="assets/snake.svg" width="100%" alt="A snake following my GitHub contributions over the past year">
+</picture>
 <!-- stats:end -->
 
