@@ -76,7 +76,7 @@ def main():
         text = replace(text, 'releases', table)
     user = get('https://api.github.com/users/bnacci')
     stats = (f"**{user['public_repos']:,}** public repositories on @bnacci · "
-             f"**{stars:,}** stars and **{forks:,}** forks across the six featured repositories")
+             f"**{stars:,}** star{'s' if stars != 1 else ''} and **{forks:,}** fork{'s' if forks != 1 else ''} across the six featured repositories")
     if all(Path('assets/' + file).is_file() for file in ['snake.svg', 'snake-dark.svg']):
         stats += """
 
