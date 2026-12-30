@@ -35,7 +35,7 @@ I'm **Eli**, a developer from Brazil and founder of [triooo](https://www.triooo.
 ## GitHub activity
 
 <!-- stats:start -->
-**5** public repositories on @bnacci · **1** stars and **0** forks across the six featured repositories
+**5** public repositories on @bnacci · **1** star and **0** forks across the six featured repositories
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
