@@ -1,0 +1,41 @@
+name: Refresh profile
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 9 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/profile.yml', 'scripts/**', 'README.md']
+permissions:
+  contents: write
+concurrency:
+  group: profile
+  cancel-in-progress: true
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        id: snake
+        continue-on-error: true
+        with:
+          github_user_name: bnacci
+          outputs: |
+            assets/snake.svg?color_snake=#171123&color_dots=#ede9f4,#dccaff,#b48aef,#8651dc,#5625a1
+            assets/snake-dark.svg?color_snake=#ffffff&color_dots=#231d30,#402766,#6b3baa,#9965f2,#d6bfff
+      - name: Refresh public stats and releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/refresh.py
+      - name: Publish changes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md assets/
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh profile activity and releases"
+          git push
+      - if: steps.snake.outcome == 'failure'
+        run: exit 1
