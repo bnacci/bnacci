@@ -34,6 +34,10 @@ I'm **Eli**, a developer from Brazil and founder of [triooo](https://www.triooo.
 
 ## GitHub activity
 
+<p align="center">
+  <a href="https://github.com/lowlighter/metrics"><img src="assets/metrics.svg" width="480" alt="GitHub activity, six-month contribution calendar and commit streaks"></a>
+</p>
+
 <!-- stats:start -->
 **5** public repositories on @bnacci · **1** star and **0** forks across the six featured repositories
 
