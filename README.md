@@ -24,8 +24,8 @@ I'm **Eli**, a developer from Brazil and founder of [triooo](https://www.triooo.
 <!-- releases:start -->
 | Date | Project | Version |
 |:--|:--|:--|
-| 2026-12-30 | [makevid](https://www.npmjs.com/package/@triooo/makevid/v/0.3.0) | 0.3.0 |
-| 2026-12-29 | [LocDev](https://github.com/trbros/locdev/releases/tag/v0.24.1) | v0.24.1 |
+| 2026-12-31 | [makevid](https://www.npmjs.com/package/@triooo/makevid/v/0.3.0) | 0.3.0 |
+| 2026-12-30 | [LocDev](https://github.com/trbros/locdev/releases/tag/v0.24.1) | v0.24.1 |
 | 2026-11-27 | [Named Routes](https://www.npmjs.com/package/@triooo/named-routes/v/2.2.0) | 2.2.0 |
 | 2026-11-23 | [Lyrius](https://github.com/bnacci/lyrius-releases/releases/tag/v1.0.2) | v1.0.2 |
 | 2026-09-19 | [XP Level System](https://www.npmjs.com/package/xp-level-system/v/1.1.0) | 1.1.0 |
